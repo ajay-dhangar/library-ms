@@ -1,0 +1,132 @@
+export const GENRES = [
+  'Fiction',
+  'Non-Fiction',
+  'Science Fiction',
+  'Fantasy',
+  'Mystery',
+  'Thriller',
+  'Romance',
+  'Biography',
+  'History',
+  'Science',
+  'Technology',
+  'Self-Help',
+  'Business',
+  'Philosophy',
+  'Poetry',
+  'Drama',
+  'Adventure',
+  'Horror',
+  'Comedy',
+  'Educational'
+];
+
+export const LANGUAGES = [
+  'English',
+  'Spanish',
+  'French',
+  'German',
+  'Italian',
+  'Portuguese',
+  'Chinese',
+  'Japanese',
+  'Korean',
+  'Arabic',
+  'Hindi',
+  'Russian'
+];
+
+export const BOOKS_PER_PAGE = 8;
+
+export const SAMPLE_BOOKS = [
+  {
+    id: '1',
+    title: 'The Great Gatsby',
+    author: 'F. Scott Fitzgerald',
+    genre: 'Fiction',
+    publishedYear: 1925,
+    isbn: '978-0-7432-7356-5',
+    pages: 180,
+    description: 'A classic American novel about the Jazz Age and the American Dream.',
+    availableCopies: 3,
+    totalCopies: 5,
+    language: 'English',
+    publisher: 'Scribner',
+    createdAt: new Date().toISOString()
+  },
+  {
+    id: '2',
+    title: 'To Kill a Mockingbird',
+    author: 'Harper Lee',
+    genre: 'Fiction',
+    publishedYear: 1960,
+    isbn: '978-0-06-112008-4',
+    pages: 324,
+    description: 'A story of racial injustice and childhood innocence in the American South.',
+    availableCopies: 2,
+    totalCopies: 4,
+    language: 'English',
+    publisher: 'J.B. Lippincott & Co.',
+    createdAt: new Date().toISOString()
+  },
+  {
+    id: '3',
+    title: 'Dune',
+    author: 'Frank Herbert',
+    genre: 'Science Fiction',
+    publishedYear: 1965,
+    isbn: '978-0-441-17271-9',
+    pages: 688,
+    description: 'A epic science fiction novel set in a distant future.',
+    availableCopies: 1,
+    totalCopies: 3,
+    language: 'English',
+    publisher: 'Chilton Books',
+    createdAt: new Date().toISOString()
+  },
+  {
+    id: '4',
+    title: 'The Hobbit',
+    author: 'J.R.R. Tolkien',
+    genre: 'Fantasy',
+    publishedYear: 1937,
+    isbn: '978-0-547-92822-7',
+    pages: 310,
+    description: 'A fantasy adventure about a hobbit\'s unexpected journey.',
+    availableCopies: 4,
+    totalCopies: 6,
+    language: 'English',
+    publisher: 'George Allen & Unwin',
+    createdAt: new Date().toISOString()
+  },
+  {
+    id: '5',
+    title: 'Agatha Christie: An Autobiography',
+    author: 'Agatha Christie',
+    genre: 'Biography',
+    publishedYear: 1977,
+    isbn: '978-0-00-712031-5',
+    pages: 544,
+    description: 'The personal story of the world\'s most famous mystery writer.',
+    availableCopies: 2,
+    totalCopies: 3,
+    language: 'English',
+    publisher: 'Collins',
+    createdAt: new Date().toISOString()
+  },
+  {
+    id: '6',
+    title: 'A Brief History of Time',
+    author: 'Stephen Hawking',
+    genre: 'Science',
+    publishedYear: 1988,
+    isbn: '978-0-553-38016-3',
+    pages: 256,
+    description: 'A landmark volume in science writing by one of the great minds of our time.',
+    availableCopies: 0,
+    totalCopies: 2,
+    language: 'English',
+    publisher: 'Bantam Books',
+    createdAt: new Date().toISOString()
+  }
+];
